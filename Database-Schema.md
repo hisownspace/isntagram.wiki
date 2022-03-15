@@ -1,4 +1,4 @@
-![isntagram-db-schema](https://user-images.githubusercontent.com/61633951/158383024-9c013139-8f12-4e79-bfa0-d1d1c45a2f25.png)
+![isntagram-db-schema](https://user-images.githubusercontent.com/61633951/158400308-f18c10c5-1139-4954-b4ab-3fe6c65e596e.png)
 
 
 ## Users
