@@ -11,3 +11,6 @@ The internal logic and structure of the database.
 
 ## [API Routes](./API-Routes)
 The backend routes that allow you to consume your precious frontend content.
+
+## [Wireframe](./Wirefram)
+Pictures of how the site is going to look
